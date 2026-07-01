@@ -1,17 +1,27 @@
-import { movies } from "@/data/movies";
+import type { Movie } from "@/types/movie";
 
 import MovieCard from "./movie-card";
 
-const MoviesGrid = () => {
+interface Props {
+  movies: Movie[];
+  title?: string;
+  description?: string;
+}
+
+const MoviesGrid = ({
+  movies,
+  title = "Featured Movies",
+  description = "Most popular releases right now.",
+}: Props) => {
   return (
     <section className="py-4">
       <header className="mb-8">
         <h2 className="text-3xl font-bold">
-          Featured Movies
+          {title}
         </h2>
 
         <p className="mt-2 text-muted-foreground">
-          Most popular releases right now.
+          {description}
         </p>
       </header>
 

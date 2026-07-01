@@ -2,37 +2,59 @@ import { Link } from "react-router-dom";
 
 import type { Movie } from "@/types/movie";
 
+import { Badge } from "@/components/ui/badge";
 import {
   Card,
   CardContent,
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
+import { getTmdbImageUrl } from "@/lib/tmdb";
 
 interface Props {
   movie: Movie;
 }
 
 const MovieCard = ({ movie }: Props) => {
+  const posterUrl = getTmdbImageUrl(movie.poster_path);
+  const releaseYear = movie.release_date
+    ? new Date(movie.release_date).getFullYear()
+    : "Sin fecha";
+  const rating = movie.vote_average
+    ? movie.vote_average.toFixed(1)
+    : "N/A";
+
   return (
     <article>
       <Card className="overflow-hidden">
-        <img
-          src={movie.posterUrl}
-          alt={movie.title}
-          className="aspect-2/3 w-full object-cover"
-        />
+        {posterUrl ? (
+          <img
+            src={posterUrl}
+            alt={movie.title}
+            className="aspect-2/3 w-full object-cover"
+          />
+        ) : (
+          <div className="flex aspect-2/3 w-full items-center justify-center bg-muted px-6 text-center text-sm text-muted-foreground">
+            Poster no disponible
+          </div>
+        )}
 
         <CardHeader>
-          <CardTitle>
+          <CardTitle className="line-clamp-2">
             {movie.title}
           </CardTitle>
         </CardHeader>
 
         <CardContent>
-          <p className="mb-4 text-sm text-muted-foreground">
-            {movie.synopsis}
-          </p>
+          <div className="mb-4 flex items-center gap-2">
+            <Badge variant="secondary">
+              {releaseYear}
+            </Badge>
+
+            <Badge variant="outline">
+              {rating}/10
+            </Badge>
+          </div>
 
           <Link
             to={`/movies/${movie.id}`}

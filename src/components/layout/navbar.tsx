@@ -10,12 +10,16 @@ import {
 
 const navigationItems = [
   {
-    label: "Home",
+    label: "Inicio",
     href: "/",
   },
   {
-    label: "Movies",
+    label: "Películas",
     href: "/movies",
+  },
+  {
+    label: "Mis compras",
+    href: "/purchased-movies",
   },
 ];
 

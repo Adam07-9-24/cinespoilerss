@@ -1,75 +1,29 @@
-# React + TypeScript + Vite
+## Evidencias - Laboratorio 15
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+### Captura 1
 
-Currently, two official plugins are available:
+![Captura 1](docs/capturas-lab15/cap1lab15.png)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### Captura 2
 
-## React Compiler
+![Captura 2](docs/capturas-lab15/cap2lab15.jpg.jpeg)
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+### Captura 3
 
-Note: This will impact Vite dev & build performances.
+![Captura 3](docs/capturas-lab15/cap3lab15.jpg.jpeg)
 
-## Expanding the ESLint configuration
+### Captura 4
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+![Captura 4](docs/capturas-lab15/cap4lab15.jpg.jpeg)
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+### Captura 5
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+![Captura 5](docs/capturas-lab15/cap5lab15.jpg.jpeg)
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+### Captura 6
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+![Captura 6](docs/capturas-lab15/cap6lab15.jpg.jpeg)
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+### Captura 7
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+![Captura 7](docs/capturas-lab15/cap7lab15.jpg.jpeg)
